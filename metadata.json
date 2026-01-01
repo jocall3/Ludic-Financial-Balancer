@@ -1,0 +1,7 @@
+{
+  "name": "Ludic Financial Balancer",
+  "description": "A revolutionary control panel for real-time financial system monitoring, predictive simulation, and autonomous AI remediation using the Gemini API.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
